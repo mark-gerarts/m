@@ -68,5 +68,26 @@
   "latex-workshop.formatting.latex": "latexindent",
   "git.openRepositoryInParentFolders": "never",
   "chat.disableAIFeatures": true,
-  "ltex.java.path": "~/.local/lib/jvm"
+  "ltex.java.path": "~/.local/lib/jvm",
+  "terminal.integrated.stickyScroll.enabled": false,
+  "ltex.enabled": [
+    "bibtex",
+    "context",
+    "context.tex",
+    "html",
+    "latex",
+    "markdown",
+    "org",
+    "restructuredtext",
+    "rsweave"
+  ],
+  "julia.symbolCacheDownload": true,
+  "julia.enableTelemetry": false,
+  "julia.juliaup.install.hint": false,
+  "workbench.layoutControl.enabled": false,
+  "workbench.navigationControl.enabled": false,
+  "workbench.browser.showInTitleBar": false,
+  "window.commandCenter": false,
+  "workbench.activityBar.compact": true,
+  "breadcrumbs.enabled": false
 }
