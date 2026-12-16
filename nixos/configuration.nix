@@ -1,8 +1,5 @@
 { config, pkgs, ... }:
 
-let
-  lemFlake = builtins.getFlake "github:lem-project/lem/main";
-in
 {
   imports = [
     ./hardware-configuration.nix
@@ -289,9 +286,9 @@ in
     shellcheck
     sbcl
     rlwrap
-    lemFlake.packages.${stdenv.hostPlatform.system}.lem-ncurses
     emacs
     openssl
+    julia
 
     # ugh
     opencode
